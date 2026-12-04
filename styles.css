@@ -118,3 +118,24 @@ body {
   height: auto;
   display: block;
 }
+
+/* Кнопка записи в WhatsApp под каждой страницей */
+.book-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin: 4px auto 12px;
+  width: min(100%, 360px);
+  padding: 16px 20px;
+  border-radius: 50px;
+  background: #25d366;
+  color: #0b1f17;
+  font-size: 17px;
+  font-weight: 600;
+  text-decoration: none;
+  box-shadow: 0 6px 18px rgba(0,0,0,.3);
+  transition: transform .15s ease, box-shadow .15s ease;
+}
+.book-btn:hover { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(0,0,0,.35); }
+.book-btn:active { transform: translateY(0); }

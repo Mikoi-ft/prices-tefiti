@@ -18,9 +18,12 @@ window.PDF_RANGES = {
   ar: { start:1, end:2 },
 };
 window.UI = {
-  ky: { priceTitle: "Баалар тизмеси", back: "Тилди тандоо" },
-  ru: { priceTitle: "Прайс-лист",      back: "Назад к языкам" },
-  en: { priceTitle: "Price List",       back: "Back to languages" },
-  zh: { priceTitle: "价目表",            back: "返回语言选择" },
-  ar: { priceTitle: "قائمة الأسعار",     back: "الرجوع لاختيار اللغة" }
+  ky: { priceTitle: "Баалар тизмеси", back: "Тилди тандоо",       book: "WhatsApp аркылуу жазылуу" },
+  ru: { priceTitle: "Прайс-лист",      back: "Назад к языкам",     book: "Записаться в WhatsApp" },
+  en: { priceTitle: "Price List",       back: "Back to languages",  book: "Book via WhatsApp" },
+  zh: { priceTitle: "价目表",            back: "返回语言选择",        book: "通过 WhatsApp 预约" },
+  ar: { priceTitle: "قائمة الأسعار",     back: "الرجوع لاختيار اللغة", book: "احجز عبر واتساب" }
 };
+
+// Кнопка записи под каждой страницей прайса
+window.WHATSAPP_URL = "https://wa.me/996755181514";
