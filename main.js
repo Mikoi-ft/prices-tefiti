@@ -43,9 +43,10 @@
         img.src = `assets/prices/${lang}/${i}.${cfg.ext||'jpg'}`;
         img.alt = `Прайс ${cfg.label} — стр. ${i}`;
         wrap.appendChild(img); pagesEl.appendChild(wrap);
-        pagesEl.appendChild(bookButton(lang));
       }
     }
+    // Кнопка записи — один раз, после последней страницы
+    pagesEl.appendChild(bookButton(lang));
 
     // можно хранить выбор, но не авто-открывать при следующем заходе
     try { localStorage.setItem('tefiti_lang', lang); } catch(e){}
